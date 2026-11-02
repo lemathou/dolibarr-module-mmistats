@@ -39,7 +39,7 @@ $groupby_fields = [
 	],
 	'categorie' => [
 		'label' => 'Catégorie Produit',
-		'sql' => 'kp.fk_categorie',
+		'sql' => 'p2.fk_categorie',
 	],
 	'fournisseur' => [
 		'label' => 'Fournisseur',
