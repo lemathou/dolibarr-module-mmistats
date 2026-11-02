@@ -26,4 +26,5 @@
 require_once '../env.inc.php';
 require_once '../main_load.inc.php';
 
+require_once __DIR__.'/../core/parameters.inc.php';
 require_once('../../mmicommon/admin/mmisetup_1.inc.php');
